@@ -17,3 +17,5 @@ D. Membuat Toolbar
    
    1. Menambahkan CSS pada file app.component.css seperti gambar berikut ini.
    2. Gambar dibawah ini merupakan hasil dari source code diatas.
+
+E. Membuat Card Daftar Alamat
