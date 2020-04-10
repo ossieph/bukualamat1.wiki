@@ -33,6 +33,7 @@ D. Membuat Toolbar
 E. Membuat Card Daftar Alamat
 
    1. Memasukan komponen card, list dan icon kedalam app.module.ts
+![f](https://user-images.githubusercontent.com/62318886/78952889-36a22080-7b01-11ea-88d7-bf4e8eaaf42a.PNG)
    2. Kemudian membuat desain card pada app.component.html.
 
       ![g](https://user-images.githubusercontent.com/62318886/78952637-787e9700-7b00-11ea-89e4-d9dfaff17c55.PNG)
@@ -42,12 +43,20 @@ E. Membuat Card Daftar Alamat
       ![h](https://user-images.githubusercontent.com/62318886/78952644-7d434b00-7b00-11ea-8edd-7ebb3ade5278.PNG)
 
    4. Gambar dibawah ini tampilan pada daftar alamat.
-
+![i](https://user-images.githubusercontent.com/62318886/78952891-3a35a780-7b01-11ea-83bb-ec63bb373028.PNG)
 F. Membuat List Menu.
  
    1. Menambahkan kode dibawah ini pada app.module.ts.
+
+      ![j](https://user-images.githubusercontent.com/62318886/78952894-3d309800-7b01-11ea-9c7f-f3cc56fd797f.PNG)
+
    2. Kemudian menambahkan juga kode dibawah ini kedalam app.component.html.
+
+      ![k](https://user-images.githubusercontent.com/62318886/78952897-402b8880-7b01-11ea-92b5-28ab3c435a64.PNG)
+
    3. Dan gambar dibawah ini merupakan hasil dari list menu.
+
+      ![l](https://user-images.githubusercontent.com/62318886/78952900-4457a600-7b01-11ea-9051-3749108a01b5.PNG)
 
 G. Membuat Penambah Alamat
 
