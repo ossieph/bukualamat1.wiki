@@ -141,3 +141,20 @@ I. Membuat Dialog Konfirmasi Hapus Data
    6. Dan ini merupakan hasil dari konfirmasi hapus.
 
       ![z4](https://user-images.githubusercontent.com/62318886/78960614-cacbb200-7b18-11ea-987b-cab5a48c2772.PNG)
+
+J. Membuat API menggunakan Codeigniter.
+
+   1. Melakukan instalisai codeigniter, langkah pertama mengunduh file dari repositori github https://github.com
+      /faridsurya/restapi_codeigniter. Kemudian mengekstrak file tersebut dan dipindah di c:xampp/htdocs dan mengubah nama 
+      folder menjadi rest-api.
+      
+      Ini merupakan isi dari folder rest-api tersebut.
+
+K. Mengatur koneksi HTTP Angular.
+
+   1. Mengimport modul HTTP pada app.module.ts seperti gambar dibawah ini.
+   2. Membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal. Dari menjalankan perintah tersebut
+      menghasilkan dua file yaitu api.service.ts dan api.service.spec.ts.
+   3. Menambahkan kode berikut ini kedalam file api.service.ts
+   4. Kemudian mengimport ApiServie dan menambahkan kode getData() pada file app.component.ts.
+   5. Menjalankan aplikasi Angular dan memeriksa halaman console pada browser dan fokus pada bagian network.
