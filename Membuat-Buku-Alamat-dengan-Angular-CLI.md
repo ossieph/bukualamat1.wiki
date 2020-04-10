@@ -217,3 +217,11 @@ L. Menampilkan Data Server
    9. Gambar dibawah ini merupakan contoh tampilan data yang diambil dari server dan yang sudah diperbarui optimis.
 
       ![14](https://user-images.githubusercontent.com/62318886/78965240-ad054980-7b26-11ea-9e7b-81180b2d4539.PNG)
+
+M. Menampilkan Data
+
+   1. Menyesuaikan trigger pada tombol yang membuka tombol dialog detail data pada app.component.html.
+   2. Membuka file app.component.ts dan menyesuaikan kode berikut ini:
+   3. Memperbarui kode pada file detail-alamat1.ts seperti gambar berikut ini:
+   4. Menyesuaikan kode berikut pada file detail-alamat1.component.html
+   5. Gambar dibawah ini merupakan hasil dari menampilkan data.
