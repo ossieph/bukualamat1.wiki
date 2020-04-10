@@ -221,7 +221,17 @@ L. Menampilkan Data Server
 M. Menampilkan Data
 
    1. Menyesuaikan trigger pada tombol yang membuka tombol dialog detail data pada app.component.html.
+
+      ![15](https://user-images.githubusercontent.com/62318886/78966018-eccd3080-7b28-11ea-8dbf-c82ce391361d.PNG)
+
    2. Membuka file app.component.ts dan menyesuaikan kode berikut ini:
+
+     ![16](https://user-images.githubusercontent.com/62318886/78966028-f2c31180-7b28-11ea-8a42-ef233d2271e7.PNG)
    3. Memperbarui kode pada file detail-alamat1.ts seperti gambar berikut ini:
+
+     ![17](https://user-images.githubusercontent.com/62318886/78966036-f6569880-7b28-11ea-8228-12cc883b4b51.PNG)
+
    4. Menyesuaikan kode berikut pada file detail-alamat1.component.html
    5. Gambar dibawah ini merupakan hasil dari menampilkan data.
+
+      ![18](https://user-images.githubusercontent.com/62318886/78966045-f9518900-7b28-11ea-9bbf-f4ab9d59a7e3.PNG)
