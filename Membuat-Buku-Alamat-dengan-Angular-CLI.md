@@ -33,7 +33,9 @@ D. Membuat Toolbar
 E. Membuat Card Daftar Alamat
 
    1. Memasukan komponen card, list dan icon kedalam app.module.ts
-![f](https://user-images.githubusercontent.com/62318886/78952889-36a22080-7b01-11ea-88d7-bf4e8eaaf42a.PNG)
+
+     ![f](https://user-images.githubusercontent.com/62318886/78952889-36a22080-7b01-11ea-88d7-bf4e8eaaf42a.PNG)
+
    2. Kemudian membuat desain card pada app.component.html.
 
       ![g](https://user-images.githubusercontent.com/62318886/78952637-787e9700-7b00-11ea-89e4-d9dfaff17c55.PNG)
@@ -42,8 +44,10 @@ E. Membuat Card Daftar Alamat
 
       ![h](https://user-images.githubusercontent.com/62318886/78952644-7d434b00-7b00-11ea-8edd-7ebb3ade5278.PNG)
 
-   4. Gambar dibawah ini tampilan pada daftar alamat.
-![i](https://user-images.githubusercontent.com/62318886/78952891-3a35a780-7b01-11ea-83bb-ec63bb373028.PNG)
+   4. Gambar dibawah ini tampilan pada daftar alamat
+.
+      ![i](https://user-images.githubusercontent.com/62318886/78952891-3a35a780-7b01-11ea-83bb-ec63bb373028.PNG)
+
 F. Membuat List Menu.
  
    1. Menambahkan kode dibawah ini pada app.module.ts.
@@ -62,28 +66,31 @@ G. Membuat Penambah Alamat
 
    1. Mengimport module MatDialog, dan MatInput pada app.module.ts.
 
-![m](https://user-images.githubusercontent.com/62318886/78953033-bd56fd80-7b01-11ea-9fe8-cd42f67d880c.PNG)
+      ![m](https://user-images.githubusercontent.com/62318886/78953033-bd56fd80-7b01-11ea-9fe8-cd42f67d880c.PNG)
+  
    2. Kemudian membuat komponen tambah alamat dengan menggunkan perintah "ng g c tambah-alamat1".
 
-
-![n](https://user-images.githubusercontent.com/62318886/78953037-c34cde80-7b01-11ea-8e40-2f758ae0017f.PNG)
+    ![n](https://user-images.githubusercontent.com/62318886/78953037-c34cde80-7b01-11ea-8e40-2f758ae0017f.PNG)
+  
    3. Saat komponen tambah-alamat dibuat maka pada sistem angular otimatis akan muncul code import dari tambah-alamat1 dan 
-      pada declaration akan muncul TambahAlamat1Component
+    pada declaration akan muncul TambahAlamat1Component
 
    4. Memasukan kode entryComponent dibawah ini pada @ngModule.
 
-![o](https://user-images.githubusercontent.com/62318886/78953115-f1322300-7b01-11ea-9c8c-72dd18017637.PNG)
+     ![o](https://user-images.githubusercontent.com/62318886/78953115-f1322300-7b01-11ea-9c8c-72dd18017637.PNG)
+   
    5. Kemudian menambahkan kode dibawah ini kedalam tambah-alamat.html.
 
-![p](https://user-images.githubusercontent.com/62318886/78953048-c9db5600-7b01-11ea-8016-5dd2dc0c0ed8.PNG)
+     ![p](https://user-images.githubusercontent.com/62318886/78953048-c9db5600-7b01-11ea-8016-5dd2dc0c0ed8.PNG)
+
    6. Mengimport MatDialog dan kode buatAlamat().
 
-![q](https://user-images.githubusercontent.com/62318886/78953054-ccd64680-7b01-11ea-83a3-0205cf84af8e.PNG)
+      ![q](https://user-images.githubusercontent.com/62318886/78953054-ccd64680-7b01-11ea-83a3-0205cf84af8e.PNG)
+
    7. Memanggil fungsi tambahAlamat() menggunakan perintah (click)="tambahAlamat()" pada file app.component.html.
 
-![r](https://user-images.githubusercontent.com/62318886/78953064-d2339100-7b01-11ea-9a7e-ba8e63c936a8.PNG)
+      ![r](https://user-images.githubusercontent.com/62318886/78953064-d2339100-7b01-11ea-9a7e-ba8e63c936a8.PNG)
+
    8. Dan ini hasil dari Tambah Alamat.
 
-
-
-![s](https://user-images.githubusercontent.com/62318886/78953068-d52e8180-7b01-11ea-932b-44e996d52ef6.PNG)
+      ![s](https://user-images.githubusercontent.com/62318886/78953068-d52e8180-7b01-11ea-932b-44e996d52ef6.PNG)
