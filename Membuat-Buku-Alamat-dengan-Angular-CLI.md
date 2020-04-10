@@ -76,7 +76,7 @@ G. Membuat Penambah Alamat
       pada declaration akan muncul TambahAlamat1Component
    4. Memasukan kode entryComponent dibawah ini pada @ngModule.
 
-     ![o](https://user-images.githubusercontent.com/62318886/78959359-e6cd5480-7b14-11ea-9770-3eb06f2aef61.PNG)
+      ![o](https://user-images.githubusercontent.com/62318886/78959442-25630f00-7b15-11ea-93cb-f46e543832f8.PNG)
 
    5. Kemudian menambahkan kode dibawah ini kedalam tambah-alamat.html.
 
