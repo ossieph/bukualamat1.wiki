@@ -164,7 +164,4 @@ K. Mengatur koneksi HTTP Angular.
       ![3](https://user-images.githubusercontent.com/62318886/78961121-893c0680-7b1a-11ea-9666-3ba22169b41a.PNG)
 
    4. Kemudian mengimport ApiServie dan menambahkan kode getData() pada file app.component.ts.
-
-     ![4](https://user-images.githubusercontent.com/62318886/78961125-8e00ba80-7b1a-11ea-95d4-c49a08f9aee4.PNG)
-
    5. Menjalankan aplikasi Angular dan memeriksa halaman console pada browser dan fokus pada bagian network.
