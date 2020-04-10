@@ -33,9 +33,6 @@ D. Membuat Toolbar
 E. Membuat Card Daftar Alamat
 
    1. Memasukan komponen card, list dan icon kedalam app.module.ts
-
-     ![f](https://user-images.githubusercontent.com/62318886/78952631-7288b600-7b00-11ea-8747-61c83411cc99.PNG)
-
    2. Kemudian membuat desain card pada app.component.html.
 
       ![g](https://user-images.githubusercontent.com/62318886/78952637-787e9700-7b00-11ea-89e4-d9dfaff17c55.PNG)
@@ -45,11 +42,13 @@ E. Membuat Card Daftar Alamat
       ![h](https://user-images.githubusercontent.com/62318886/78952644-7d434b00-7b00-11ea-8edd-7ebb3ade5278.PNG)
 
    4. Gambar dibawah ini tampilan pada daftar alamat.
+
 F. Membuat List Menu.
  
    1. Menambahkan kode dibawah ini pada app.module.ts.
    2. Kemudian menambahkan juga kode dibawah ini kedalam app.component.html.
    3. Dan gambar dibawah ini merupakan hasil dari list menu.
+
 G. Membuat Penambah Alamat
 
    1. Mengimport module MatDialog, dan MatInput pada app.module.ts.
