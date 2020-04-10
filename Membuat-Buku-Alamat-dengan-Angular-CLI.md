@@ -98,20 +98,20 @@ H. Membuat Detail Alamat
 
    1. Membuat komponen detail-alamat dengan menggunkan perintah "ng g c detail-alamat1".
 
-     ![t](https://user-images.githubusercontent.com/62318886/78959715-0c0e9280-7b16-11ea-8094-c8e54ea856fb.PNG)
+     ![t](https://user-images.githubusercontent.com/62318886/78959854-6871b200-7b16-11ea-84a0-087acc485f02.PNG)
 
    2. Menambahkan kode dibawah ini dalam detail-alamat1.component.html.
 
-     ![u](https://user-images.githubusercontent.com/62318886/78959720-0f098300-7b16-11ea-811c-059e7692ce5d.PNG)
+      ![u](https://user-images.githubusercontent.com/62318886/78959859-6d366600-7b16-11ea-920a-7fe2858cb0b1.PNG)
 
    3. Mengimport DetailAlamat1 dan menbahkan kode detailAlamat().
 
-     ![v](https://user-images.githubusercontent.com/62318886/78959723-12047380-7b16-11ea-9274-a7d9a7e69276.PNG)
+     ![v](https://user-images.githubusercontent.com/62318886/78959863-6f98c000-7b16-11ea-8187-e9840eadcb40.PNG)
 
    4. Memanggil fungsi detailAlamat() pada file app.component.html.
 
-      ![w](https://user-images.githubusercontent.com/62318886/78959725-1466cd80-7b16-11ea-8bb8-d0d91b9b4d67.PNG)
+     ![w](https://user-images.githubusercontent.com/62318886/78959864-7293b080-7b16-11ea-9706-8dfb59696176.PNG)
 
    5. Gambar dibawah ini merupakan hasil dari Detail Alamat.
 
-     ![x](https://user-images.githubusercontent.com/62318886/78959731-1761be00-7b16-11ea-94eb-fc4f40fa557f.PNG)
+     ![x](https://user-images.githubusercontent.com/62318886/78959867-74f60a80-7b16-11ea-86c2-3283bafce308.PNG)
