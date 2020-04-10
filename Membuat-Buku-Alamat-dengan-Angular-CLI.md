@@ -8,15 +8,27 @@ B. Memulai Angular
    2. Memasang template, pada projek ini menggunkan material desain sebagai framework UI. Untuk mengintegrasikan MD
       dalam projek angular dengan menggunakan perintaj "ng add @angular/material"
 
+      ![a](https://user-images.githubusercontent.com/62318886/78952424-a8796a80-7aff-11ea-8723-3941bf65494f.PNG)
+
 C. Menerapkan Template dalam Aplikasi
 
-   1. Memasukan modul komponen material kedalam modul app.module.ts.
+   1. Memasukan modul komponen material kedalam modul app.module.ts. 
+
+      ![b](https://user-images.githubusercontent.com/62318886/78952427-ab745b00-7aff-11ea-9e4f-f674637e18fb.PNG)
+
    2. Memasukan komponen desain pada app.component.html.
+
+      ![c](https://user-images.githubusercontent.com/62318886/78952431-add6b500-7aff-11ea-855c-3e9e09b6de0e.PNG)
 
 D. Membuat Toolbar
    
    1. Menambahkan CSS pada file app.component.css seperti gambar berikut ini.
+
+      ![d](https://user-images.githubusercontent.com/62318886/78952434-b29b6900-7aff-11ea-9b0e-3cd915a3eb35.PNG)
+
    2. Gambar dibawah ini merupakan hasil dari source code diatas.
+
+      ![e](https://user-images.githubusercontent.com/62318886/78952438-b5965980-7aff-11ea-86d9-3bc742d10666.PNG)
 
 E. Membuat Card Daftar Alamat
 
