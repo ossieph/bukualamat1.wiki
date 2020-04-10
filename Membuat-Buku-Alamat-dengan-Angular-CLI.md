@@ -45,23 +45,11 @@ E. Membuat Card Daftar Alamat
       ![h](https://user-images.githubusercontent.com/62318886/78952644-7d434b00-7b00-11ea-8edd-7ebb3ade5278.PNG)
 
    4. Gambar dibawah ini tampilan pada daftar alamat.
-
-     ![i](https://user-images.githubusercontent.com/62318886/78952652-80d6d200-7b00-11ea-9c3f-0e37005e0c69.PNG)
-
 F. Membuat List Menu.
  
    1. Menambahkan kode dibawah ini pada app.module.ts.
-
-    ![j](https://user-images.githubusercontent.com/62318886/78952655-83d1c280-7b00-11ea-971c-d4a6a3f1368f.PNG)
-
    2. Kemudian menambahkan juga kode dibawah ini kedalam app.component.html.
-
-     ![k](https://user-images.githubusercontent.com/62318886/78952660-86ccb300-7b00-11ea-8d1f-4f8a920c08c9.PNG)
-
    3. Dan gambar dibawah ini merupakan hasil dari list menu.
-
-     ![l](https://user-images.githubusercontent.com/62318886/78952662-8a603a00-7b00-11ea-860e-5e65c947bcfa.PNG)
-
 G. Membuat Penambah Alamat
 
    1. Mengimport module MatDialog, dan MatInput pada app.module.ts.
