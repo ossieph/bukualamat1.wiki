@@ -34,7 +34,7 @@ E. Membuat Card Daftar Alamat
 
    1. Memasukan komponen card, list dan icon kedalam app.module.ts
 
-     ![f](https://user-images.githubusercontent.com/62318886/78952889-36a22080-7b01-11ea-88d7-bf4e8eaaf42a.PNG)
+      ![f](https://user-images.githubusercontent.com/62318886/78959276-aa015d80-7b14-11ea-9382-062a793a1d60.PNG)
 
    2. Kemudian membuat desain card pada app.component.html.
 
