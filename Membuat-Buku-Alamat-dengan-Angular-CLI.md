@@ -124,11 +124,11 @@ I. Membuat Dialog Konfirmasi Hapus Data
 
    2. Mengimport DialogKonfirmasi dan menambahkan kode konfirmasiHapus().
 
-     ![z](https://user-images.githubusercontent.com/62318886/78960440-4b3de300-7b18-11ea-9ff5-14d41e743e57.PNG)
+      ![z](https://user-images.githubusercontent.com/62318886/78960589-bedff000-7b18-11ea-9223-16e84669268d.PNG)
 
    3. Menambahkan kode dibawah ini dalam dialog-konfirmasi1.component.html.
 
-     ![z1](https://user-images.githubusercontent.com/62318886/78960444-4e38d380-7b18-11ea-8def-61d71d1140f7.PNG)
+      ![z1](https://user-images.githubusercontent.com/62318886/78960604-c7d0c180-7b18-11ea-9ab3-158f64151002.PNG)
 
    4. Memasukkan fungsi konfirmasiHapus() kedalam dialog-konfirmasi1.ts seperti gambar dibawah ini.
 
@@ -140,4 +140,4 @@ I. Membuat Dialog Konfirmasi Hapus Data
 
    6. Dan ini merupakan hasil dari konfirmasi hapus.
 
-     ![z4](https://user-images.githubusercontent.com/62318886/78960456-58f36880-7b18-11ea-9c69-e676199d566d.PNG)
+      ![z4](https://user-images.githubusercontent.com/62318886/78960614-cacbb200-7b18-11ea-987b-cab5a48c2772.PNG)
