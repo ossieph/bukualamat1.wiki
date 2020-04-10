@@ -97,21 +97,10 @@ G. Membuat Penambah Alamat
 H. Membuat Detail Alamat
 
    1. Membuat komponen detail-alamat dengan menggunkan perintah "ng g c detail-alamat1".
-
-     ![t](https://user-images.githubusercontent.com/62318886/78959854-6871b200-7b16-11ea-84a0-087acc485f02.PNG)
-
    2. Menambahkan kode dibawah ini dalam detail-alamat1.component.html.
 
       ![u](https://user-images.githubusercontent.com/62318886/78959859-6d366600-7b16-11ea-920a-7fe2858cb0b1.PNG)
 
    3. Mengimport DetailAlamat1 dan menbahkan kode detailAlamat().
-
-     ![v](https://user-images.githubusercontent.com/62318886/78959863-6f98c000-7b16-11ea-8187-e9840eadcb40.PNG)
-
    4. Memanggil fungsi detailAlamat() pada file app.component.html.
-
-     ![w](https://user-images.githubusercontent.com/62318886/78959864-7293b080-7b16-11ea-9706-8dfb59696176.PNG)
-
    5. Gambar dibawah ini merupakan hasil dari Detail Alamat.
-
-     ![x](https://user-images.githubusercontent.com/62318886/78959867-74f60a80-7b16-11ea-86c2-3283bafce308.PNG)
