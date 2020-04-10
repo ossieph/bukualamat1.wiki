@@ -147,14 +147,32 @@ J. Membuat API menggunakan Codeigniter.
    1. Melakukan instalisai codeigniter, langkah pertama mengunduh file dari repositori github https://github.com
       /faridsurya/restapi_codeigniter. Kemudian mengekstrak file tersebut dan dipindah di c:xampp/htdocs dan mengubah nama 
       folder menjadi rest-api.
+
+      ![1 1](https://user-images.githubusercontent.com/62318886/78961104-73c6dc80-7b1a-11ea-8cb4-a7ada50e4059.PNG)
       
       Ini merupakan isi dari folder rest-api tersebut.
+
+      ![1 2](https://user-images.githubusercontent.com/62318886/78961106-76c1cd00-7b1a-11ea-961e-07e64669524c.PNG)
 
 K. Mengatur koneksi HTTP Angular.
 
    1. Mengimport modul HTTP pada app.module.ts seperti gambar dibawah ini.
+
+     ![1](https://user-images.githubusercontent.com/62318886/78961114-83462580-7b1a-11ea-8a30-b2019e6ada65.PNG)
+
    2. Membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal. Dari menjalankan perintah tersebut
       menghasilkan dua file yaitu api.service.ts dan api.service.spec.ts.
+
+     ![2](https://user-images.githubusercontent.com/62318886/78961118-86d9ac80-7b1a-11ea-91b7-8fe6acad80d7.PNG)
+
    3. Menambahkan kode berikut ini kedalam file api.service.ts
+
+      ![3](https://user-images.githubusercontent.com/62318886/78961121-893c0680-7b1a-11ea-9666-3ba22169b41a.PNG)
+
    4. Kemudian mengimport ApiServie dan menambahkan kode getData() pada file app.component.ts.
+
+     ![4](https://user-images.githubusercontent.com/62318886/78961125-8e00ba80-7b1a-11ea-95d4-c49a08f9aee4.PNG)
+
    5. Menjalankan aplikasi Angular dan memeriksa halaman console pada browser dan fokus pada bagian network.
+
+     ![5](https://user-images.githubusercontent.com/62318886/78961128-922cd800-7b1a-11ea-98a9-43f549497b7a.PNG)
