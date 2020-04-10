@@ -216,4 +216,4 @@ L. Menampilkan Data Server
 
    9. Gambar dibawah ini merupakan contoh tampilan data yang diambil dari server dan yang sudah diperbarui optimis.
 
-     ![14](https://user-images.githubusercontent.com/62318886/78965152-69124480-7b26-11ea-99f9-952e9bb98c2f.PNG)
+      ![14](https://user-images.githubusercontent.com/62318886/78965240-ad054980-7b26-11ea-9e7b-81180b2d4539.PNG)
