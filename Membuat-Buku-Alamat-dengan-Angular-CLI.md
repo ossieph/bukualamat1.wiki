@@ -181,13 +181,39 @@ L. Menampilkan Data Server
 
    1. Menyediakan data pada API, langkah pertama membuat MySql databae menggunakan phpmyadmin melalui browser alamat
       localhost/phpmyadmin, dan membuat database dengan nama-alamat1 yang didalamnya terdapat tabel alamat.
+
+      ![6](https://user-images.githubusercontent.com/62318886/78964666-2d2aaf80-7b25-11ea-9cbd-6861878fd797.PNG)
+
    2. Kemudiaan memasukan data kedalam tabel, maka hasilnya akan seperti ini:
+
+      ![7](https://user-images.githubusercontent.com/62318886/78964672-30be3680-7b25-11ea-8847-e38adc88a9c2.PNG)
+
    3. Membuka file rest-api/application/config/database.php dan mengisikan buku-alamat1 pada atribut database.
+
+      ![8](https://user-images.githubusercontent.com/62318886/78964675-33b92700-7b25-11ea-8527-b4e0ec2c5b31.PNG)
+
    4. Beriknya membuka file rest-api/application/api.php dan samakan dengan kode berikut.
+
+      ![9](https://user-images.githubusercontent.com/62318886/78964678-36b41780-7b25-11ea-9139-f5d9f5ce1677.PNG)
+
    5. Menampilkan data aplikasi angular, membuka file api.service.ts dan update file sehingga menjadi seperti kode
       berikut.
+
+      ![10](https://user-images.githubusercontent.com/62318886/78964695-3e73bc00-7b25-11ea-9cc9-7e425a79ed06.PNG)
+
    6. Mengganti getData() menjadi kode dibawah ini pada file app.component.ts
+
+   ![11](https://user-images.githubusercontent.com/62318886/78964704-40d61600-7b25-11ea-8f95-350766cc6f1a.PNG)
+
    7. Selanjutnya menjalankan aplikasi angular dan memeriksa apakah data alamat tadi sidah tersedia dengan memeriksa 
       Network pada browser.
+
+      ![12](https://user-images.githubusercontent.com/62318886/78964711-459aca00-7b25-11ea-8e7f-724ec1886cae.PNG)
+
    8. Mengupdate file app.component.html sehingga seperti kode berikut ini.
+
+     ![13](https://user-images.githubusercontent.com/62318886/78964714-47fd2400-7b25-11ea-8ae0-5855edde4449.PNG)
+
    9. Gambar dibawah ini merupakan contoh tampilan data yang diambil dari server dan yang sudah diperbarui optimis.
+
+     ![14](https://user-images.githubusercontent.com/62318886/78964716-4af81480-7b25-11ea-8048-0505a1b6c05b.PNG)
