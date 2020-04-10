@@ -211,4 +211,9 @@ L. Menampilkan Data Server
       ![12](https://user-images.githubusercontent.com/62318886/78964711-459aca00-7b25-11ea-8e7f-724ec1886cae.PNG)
 
    8. Mengupdate file app.component.html sehingga seperti kode berikut ini.
+
+      ![13](https://user-images.githubusercontent.com/62318886/78965148-66afea80-7b26-11ea-8b69-d7846c4c624e.PNG)
+
    9. Gambar dibawah ini merupakan contoh tampilan data yang diambil dari server dan yang sudah diperbarui optimis.
+
+     ![14](https://user-images.githubusercontent.com/62318886/78965152-69124480-7b26-11ea-99f9-952e9bb98c2f.PNG)
