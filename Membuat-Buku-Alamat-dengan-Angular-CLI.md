@@ -119,8 +119,25 @@ H. Membuat Detail Alamat
 I. Membuat Dialog Konfirmasi Hapus Data
   
    1. Membuat komponen dialog-konfirmasi dengan menggunakan perintah "ng g c dialog-konfirmasi".
+
+      ![y](https://user-images.githubusercontent.com/62318886/78960437-4842f280-7b18-11ea-8747-57c1554c4e19.PNG)
+
    2. Mengimport DialogKonfirmasi dan menambahkan kode konfirmasiHapus().
+
+     ![z](https://user-images.githubusercontent.com/62318886/78960440-4b3de300-7b18-11ea-9ff5-14d41e743e57.PNG)
+
    3. Menambahkan kode dibawah ini dalam dialog-konfirmasi1.component.html.
+
+     ![z1](https://user-images.githubusercontent.com/62318886/78960444-4e38d380-7b18-11ea-8def-61d71d1140f7.PNG)
+
    4. Memasukkan fungsi konfirmasiHapus() kedalam dialog-konfirmasi1.ts seperti gambar dibawah ini.
+
+      ![z2](https://user-images.githubusercontent.com/62318886/78960448-5133c400-7b18-11ea-9350-f340039327d7.PNG)
+
    5. Memanggil fungsi konfirmasiHapus().
+
+      ![z3](https://user-images.githubusercontent.com/62318886/78960452-55f87800-7b18-11ea-9f07-578c42e3dbcf.PNG)
+
    6. Dan ini merupakan hasil dari konfirmasi hapus.
+
+     ![z4](https://user-images.githubusercontent.com/62318886/78960456-58f36880-7b18-11ea-9c69-e676199d566d.PNG)
