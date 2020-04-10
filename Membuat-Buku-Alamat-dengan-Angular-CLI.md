@@ -69,11 +69,19 @@ G. Membuat Penambah Alamat
       ![m](https://user-images.githubusercontent.com/62318886/78953033-bd56fd80-7b01-11ea-9fe8-cd42f67d880c.PNG)
   
    2. Kemudian membuat komponen tambah alamat dengan menggunkan perintah "ng g c tambah-alamat1".
-   3. Saat komponen tambah-alamat dibuat maka pada sistem angular otimatis akan muncul code import dari tambah-alamat1 dan 
-    pada declaration akan muncul TambahAlamat1Component
 
+      ![n](https://user-images.githubusercontent.com/62318886/78959357-e46afa80-7b14-11ea-9546-53c247c18c6d.PNG)
+
+   3. Saat komponen tambah-alamat dibuat maka pada sistem angular otimatis akan muncul code import dari tambah-alamat1 dan 
+      pada declaration akan muncul TambahAlamat1Component
    4. Memasukan kode entryComponent dibawah ini pada @ngModule.
+
+     ![o](https://user-images.githubusercontent.com/62318886/78959359-e6cd5480-7b14-11ea-9770-3eb06f2aef61.PNG)
+
    5. Kemudian menambahkan kode dibawah ini kedalam tambah-alamat.html.
+
+      ![p](https://user-images.githubusercontent.com/62318886/78959362-ea60db80-7b14-11ea-8929-c3744f135cf0.PNG)
+
    6. Mengimport MatDialog dan kode buatAlamat().
 
       ![q](https://user-images.githubusercontent.com/62318886/78953054-ccd64680-7b01-11ea-83a3-0205cf84af8e.PNG)
