@@ -227,3 +227,17 @@ M. Menampilkan Data
    5. Gambar dibawah ini merupakan hasil dari menampilkan data.
 
       ![18](https://user-images.githubusercontent.com/62318886/78966045-f9518900-7b28-11ea-9bbf-f4ab9d59a7e3.PNG)
+
+N. Memperbarui Data
+   
+   1. Langkah pertama, membuka fime app.component.html dan menambahkan kode berikut ini.
+   2. Menambahkan kode pada bagian editAlamat(data) di file app.component.ts.
+   3. Menyesuaikan kode berikut ini pada bagian file tambah-alamat.component.ts.
+   4. Menyesuaikan kode berikut ini pada file app.component.ts.
+   5. Ini merupakan hasil dari memperbarui data yang akan muncul secara otomatis.
+
+O. Menghapus Data
+  
+   1. Menambahkan fungsi penghapus data pada app.component.ts menyesuaikan gambar berikut ini.
+   2. Kemudian menambahkan perintah hapus pada tombol yang sudah dilengkapi dengan parameter id data.
+   3. Gambar dibawah ini merupakan hasil dari konfirmasi hapus. 
