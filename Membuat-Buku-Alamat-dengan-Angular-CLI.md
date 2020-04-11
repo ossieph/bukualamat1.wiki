@@ -1,8 +1,8 @@
-Langkah - langkah  Membuat Buku Alamat dengan Menggunakan Angular CLI
+**Langkah - langkah  Membuat Buku Alamat dengan Menggunakan Angular CLI**
 
-A. Melakukan Instalasi Angular terlebih dahulu.
+**A. Melakukan Instalasi Angular terlebih dahulu.**
 
-B. Memulai Angular
+**B. Memulai Angular**
    
    1. Membuat projek baru Angular dengan menggunkan perintah "ng new buku-alamat1".
    2. Memasang template, pada projek ini menggunkan material desain sebagai framework UI. Untuk mengintegrasikan MD
@@ -10,7 +10,7 @@ B. Memulai Angular
 
       ![a](https://user-images.githubusercontent.com/62318886/78952424-a8796a80-7aff-11ea-8723-3941bf65494f.PNG)
 
-C. Menerapkan Template dalam Aplikasi
+**C. Menerapkan Template dalam Aplikasi**
 
    1. Memasukan modul komponen material kedalam modul app.module.ts. 
 
@@ -20,7 +20,7 @@ C. Menerapkan Template dalam Aplikasi
 
       ![c](https://user-images.githubusercontent.com/62318886/78952431-add6b500-7aff-11ea-855c-3e9e09b6de0e.PNG)
 
-D. Membuat Toolbar
+**D. Membuat Toolbar**
    
    1. Menambahkan CSS pada file app.component.css seperti gambar berikut ini.
 
@@ -30,7 +30,7 @@ D. Membuat Toolbar
 
       ![e](https://user-images.githubusercontent.com/62318886/78952438-b5965980-7aff-11ea-86d9-3bc742d10666.PNG)
 
-E. Membuat Card Daftar Alamat
+**E. Membuat Card Daftar Alamat**
 
    1. Memasukan komponen card, list dan icon kedalam app.module.ts
 
@@ -48,7 +48,7 @@ E. Membuat Card Daftar Alamat
 .
       ![i](https://user-images.githubusercontent.com/62318886/78952891-3a35a780-7b01-11ea-83bb-ec63bb373028.PNG)
 
-F. Membuat List Menu.
+**F. Membuat List Menu.**
  
    1. Menambahkan kode dibawah ini pada app.module.ts.
 
@@ -62,7 +62,7 @@ F. Membuat List Menu.
 
       ![l](https://user-images.githubusercontent.com/62318886/78952900-4457a600-7b01-11ea-9051-3749108a01b5.PNG)
 
-G. Membuat Penambah Alamat
+**G. Membuat Penambah Alamat**
 
    1. Mengimport module MatDialog, dan MatInput pada app.module.ts.
 
@@ -94,7 +94,7 @@ G. Membuat Penambah Alamat
 
       ![s](https://user-images.githubusercontent.com/62318886/78953068-d52e8180-7b01-11ea-932b-44e996d52ef6.PNG)
 
-H. Membuat Detail Alamat
+**H. Membuat Detail Alamat**
 
    1. Membuat komponen detail-alamat dengan menggunkan perintah "ng g c detail-alamat1".
 
@@ -116,7 +116,7 @@ H. Membuat Detail Alamat
 
       ![x](https://user-images.githubusercontent.com/62318886/78960031-f5b50680-7b16-11ea-83a9-70914aa6de21.PNG)
 
-I. Membuat Dialog Konfirmasi Hapus Data
+**I. Membuat Dialog Konfirmasi Hapus Data**
   
    1. Membuat komponen dialog-konfirmasi dengan menggunakan perintah "ng g c dialog-konfirmasi".
 
@@ -142,7 +142,7 @@ I. Membuat Dialog Konfirmasi Hapus Data
 
       ![z4](https://user-images.githubusercontent.com/62318886/78960614-cacbb200-7b18-11ea-987b-cab5a48c2772.PNG)
 
-J. Membuat API menggunakan Codeigniter.
+**J. Membuat API menggunakan Codeigniter.**
 
    1. Melakukan instalisai codeigniter, langkah pertama mengunduh file dari repositori github https://github.com
       /faridsurya/restapi_codeigniter. Kemudian mengekstrak file tersebut dan dipindah di c:xampp/htdocs dan mengubah nama 
@@ -154,7 +154,7 @@ J. Membuat API menggunakan Codeigniter.
 
       ![1 2](https://user-images.githubusercontent.com/62318886/78961106-76c1cd00-7b1a-11ea-961e-07e64669524c.PNG)
 
-K. Mengatur koneksi HTTP Angular.
+**K. Mengatur koneksi HTTP Angular.**
 
    1. Mengimport modul HTTP pada app.module.ts seperti gambar dibawah ini.
 
@@ -177,7 +177,7 @@ K. Mengatur koneksi HTTP Angular.
 
       ![5](https://user-images.githubusercontent.com/62318886/78962513-7f1c0700-7b1e-11ea-9370-5f5c9b5728b7.PNG)
 
-L. Menampilkan Data Server
+**L. Menampilkan Data Server**
 
    1. Menyediakan data pada API, langkah pertama membuat MySql databae menggunakan phpmyadmin melalui browser alamat
       localhost/phpmyadmin, dan membuat database dengan nama-alamat1 yang didalamnya terdapat tabel alamat.
@@ -203,7 +203,7 @@ L. Menampilkan Data Server
 
    6. Mengganti getData() menjadi kode dibawah ini pada file app.component.ts
 
-   ![11](https://user-images.githubusercontent.com/62318886/78964704-40d61600-7b25-11ea-8f95-350766cc6f1a.PNG)
+      ![11](https://user-images.githubusercontent.com/62318886/78964704-40d61600-7b25-11ea-8f95-350766cc6f1a.PNG)
 
    7. Selanjutnya menjalankan aplikasi angular dan memeriksa apakah data alamat tadi sidah tersedia dengan memeriksa 
       Network pada browser.
@@ -218,7 +218,7 @@ L. Menampilkan Data Server
 
       ![14](https://user-images.githubusercontent.com/62318886/78965240-ad054980-7b26-11ea-9e7b-81180b2d4539.PNG)
 
-M. Menampilkan Data
+**M. Menampilkan Data**
 
    1. Menyesuaikan trigger pada tombol yang membuka tombol dialog detail data pada app.component.html.
 
@@ -240,7 +240,7 @@ M. Menampilkan Data
 
       ![24](https://user-images.githubusercontent.com/62318886/79034318-38421600-7bdf-11ea-9c94-9e6ebb4d3b27.PNG)
 
-N. Memperbarui Data
+**N. Memperbarui Data**
    
    1. Langkah pertama, membuka fime app.component.html dan menambahkan kode berikut ini.
 
@@ -262,7 +262,7 @@ N. Memperbarui Data
 
       ![31](https://user-images.githubusercontent.com/62318886/79034367-8f47eb00-7bdf-11ea-8c0c-23c1cf986188.PNG)
 
-O. Menghapus Data
+**O. Menghapus Data**
   
    1. Menambahkan fungsi penghapus data pada app.component.ts menyesuaikan gambar berikut ini.
 
