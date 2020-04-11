@@ -265,5 +265,12 @@ N. Memperbarui Data
 O. Menghapus Data
   
    1. Menambahkan fungsi penghapus data pada app.component.ts menyesuaikan gambar berikut ini.
+
+      ![29](https://user-images.githubusercontent.com/62318886/79034409-df26b200-7bdf-11ea-8ae5-1ca010a92b25.PNG)
+
    2. Kemudian menambahkan perintah hapus pada tombol yang sudah dilengkapi dengan parameter id data.
+
+      ![30](https://user-images.githubusercontent.com/62318886/79034410-e1890c00-7bdf-11ea-894a-12192540214d.PNG)
+
    3. Gambar dibawah ini merupakan hasil dari konfirmasi hapus. 
+      ![32](https://user-images.githubusercontent.com/62318886/79034415-e64dc000-7bdf-11ea-902d-b9d24a42a963.PNG)
