@@ -243,10 +243,24 @@ M. Menampilkan Data
 N. Memperbarui Data
    
    1. Langkah pertama, membuka fime app.component.html dan menambahkan kode berikut ini.
+
+      ![25](https://user-images.githubusercontent.com/62318886/79034358-83f4bf80-7bdf-11ea-9662-cd393ab61c7e.PNG)
+
    2. Menambahkan kode pada bagian editAlamat(data) di file app.component.ts.
+
+      ![26](https://user-images.githubusercontent.com/62318886/79034360-86571980-7bdf-11ea-9d9f-b49436ee5c3b.PNG)
+
    3. Menyesuaikan kode berikut ini pada bagian file tambah-alamat.component.ts.
+
+      ![27](https://user-images.githubusercontent.com/62318886/79034362-89eaa080-7bdf-11ea-9e2a-94c24c61ff64.PNG)
+
    4. Menyesuaikan kode berikut ini pada file app.component.ts.
+
+      ![28](https://user-images.githubusercontent.com/62318886/79034364-8bb46400-7bdf-11ea-85e6-3cc0c1bd8ce3.PNG)
+
    5. Ini merupakan hasil dari memperbarui data yang akan muncul secara otomatis.
+
+      ![31](https://user-images.githubusercontent.com/62318886/79034367-8f47eb00-7bdf-11ea-8c0c-23c1cf986188.PNG)
 
 O. Menghapus Data
   
